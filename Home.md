@@ -1,1 +1,1 @@
-Welcome to the AngularSlider wiki!
+Welcome to the NpnSlider wiki!
